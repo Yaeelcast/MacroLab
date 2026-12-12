@@ -1,0 +1,2 @@
+# Instalación mínima: autoclick, mantener pulsado, macros, overlay y selector de píxel.
+pynput

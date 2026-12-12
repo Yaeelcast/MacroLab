@@ -1,0 +1,7 @@
+# Opcional y pesado: solo para las reglas por pantalla (comandos `run` y `snap`).
+numpy
+mss
+pillow
+opencv-python-headless   # solo si usas condiciones "template" (buscar iconos); sin ventanas de OpenCV
+pygetwindow              # opcional: localizar la ventana del juego (Windows)
+pytesseract              # opcional: condición "text" (requiere instalar Tesseract-OCR)
